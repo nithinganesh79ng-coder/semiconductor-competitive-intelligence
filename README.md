@@ -14,6 +14,7 @@ Independent portfolio research | Python · SQLite · pandas · NumPy · Plotly �
 - [Technical Findings](reports/executive_findings.md)
 - [Automated Test Results](reports/test_results.txt)
 - [SQL Analytical Queries](sql/examples.sql)
+
 A retrospective competitive-intelligence prototype for Lam Research (LRCX), Applied Materials (AMAT) and KLA (KLAC), covering quarterly financial periods ending in 2018–2026. It extracts SEC Company Facts, normalizes fiscal periods, audits conflicting disclosures, calculates financial metrics, and integrates FRED manufacturing indicators. This is not an official company product or a production deployment.
 
 ## Start here

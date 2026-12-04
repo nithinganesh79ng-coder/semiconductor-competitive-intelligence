@@ -81,4 +81,5 @@ On Windows activate with `.venv\Scripts\activate`. Optional paths: `python main.
 
 `reference/original_snapshot.zip` preserves the user's supplied archive for regression comparison. Unit tests exercise known synthetic inputs; integration tests rebuild from all five source files and compare every table and executive view to the reference. Numerical comparisons use relative and absolute tolerance of 1e-10, with dtype differences allowed. The HTML structure was checked for six Plotly charts; interactive browser behavior was not independently tested in this refactor.
 
-This package is intended for private review. Check redistribution terms for the source snapshots, remove unnecessary reference/build copies, and review repository privacy before public upload. No external publication has been performed.
+This repository presents an independent, AI-assisted, reproducible research prototype using archived public-source datasets. Source attribution and methodological limitations are documented above. The results do not represent an official company analysis, production deployment or validated forecasting model. Third-party data remain subject to their respective redistribution terms.
+ 

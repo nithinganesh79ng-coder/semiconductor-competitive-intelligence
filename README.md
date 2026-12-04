@@ -1,7 +1,19 @@
 # Semiconductor Competitive Intelligence & Automated Data Pipeline
 
 Independent portfolio research | Python · SQLite · pandas · NumPy · Plotly · applied statistics
+[![Live Dashboard](https://img.shields.io/badge/Live_Dashboard-View_Analytics-198F78?style=for-the-badge)](https://nithinganesh79ng-coder.github.io/semiconductor-competitive-intelligence/dashboard/)
+![Python](https://img.shields.io/badge/Python-3.13-3776AB?style=flat-square)
+![SQLite](https://img.shields.io/badge/SQLite-24_Tables-003B57?style=flat-square)
+![Tests](https://img.shields.io/badge/Snapshot_Tests-32_Passed-brightgreen?style=flat-square)
 
+## Explore the project
+
+- [Live Interactive Dashboard](https://nithinganesh79ng-coder.github.io/semiconductor-competitive-intelligence/dashboard/)
+- [Executive Research Report](reports/executive_research_report.pdf)
+- [Executive Presentation](reports/executive_presentation.pptx)
+- [Technical Findings](reports/executive_findings.md)
+- [Automated Test Results](reports/test_results.txt)
+- [SQL Analytical Queries](sql/examples.sql)
 A retrospective competitive-intelligence prototype for Lam Research (LRCX), Applied Materials (AMAT) and KLA (KLAC), covering quarterly financial periods ending in 2018–2026. It extracts SEC Company Facts, normalizes fiscal periods, audits conflicting disclosures, calculates financial metrics, and integrates FRED manufacturing indicators. This is not an official company product or a production deployment.
 
 ## Start here
